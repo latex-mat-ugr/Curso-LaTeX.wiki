@@ -1,1 +1,3 @@
-Curso-LaTeX-AMAT wiki
+# Curso-LaTeX-AMAT wiki
+
+Aquí pondremos algunas recomendaciones
