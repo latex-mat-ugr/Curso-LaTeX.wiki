@@ -1,1 +1,1 @@
-Welcome to the Curso-LaTeX-AMAT wiki!
+Curso-LaTeX-AMAT wiki
