@@ -17,4 +17,3 @@ Otros editores para Windows:
 - [Texmaker](http://www.xm1math.net/texmaker/)
 
 - [TeXnicCenter](http://www.texniccenter.org)
-
